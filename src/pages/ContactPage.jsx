@@ -30,7 +30,7 @@ function ContactPage() {
         </div>
 
         <div className="contact-info-image">
-          <img src="/kuppe1.png" alt="Marie-Luise Kuppe" />
+          <img src="/public/kuppe1.jpg" alt="Marie-Luise Kuppe" />
         </div>
       </section>
     </div>

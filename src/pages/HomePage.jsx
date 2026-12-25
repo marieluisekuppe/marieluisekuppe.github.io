@@ -11,11 +11,15 @@ function HomePage() {
       <section className="hero-section">
         <img className="hero-ornament" src="/hero-ornament.svg" alt="" />
         <div className="hero-intro">
-          <h1>Marie-Luise<br />Kuppe</h1>
+          <h1>
+            Marie-Luise
+            <br />
+            Kuppe
+          </h1>
           <p>Multimediedesigner</p>
         </div>
         <div className="hero-portrait-frame">
-          <img src="/kuppe3.png" alt="Marie-Luise Kuppe" />
+          <img src="/public/kuppe3.jpg" alt="Marie-Luise Kuppe" />
         </div>
       </section>
 
