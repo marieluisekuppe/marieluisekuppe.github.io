@@ -26,9 +26,9 @@ const projects = [
       {
         heading: "Undersøgelse og prioritet",
         paragraphs: [
-          "Igennem heuristisk evalueringer, brugerundersøgelser og iteration, er vi kommet frem til disse følgende tre områder til forbedring.",
+          "Igennem heuristisk evalueringer, brugerundersøgelser og iteration, er vi kommet frem til disse følgende fire områder til forbedring.",
         ],
-        subheading: "3 centrale områder til forbedring",
+        subheading: "4 centrale områder til forbedring",
         issueCards: [
           {
             number: "01",
