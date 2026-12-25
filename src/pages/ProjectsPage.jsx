@@ -36,7 +36,7 @@ function ProjectsPage() {
               </div>
               <div className="home-project-caption">
                 <h3>{project.title}</h3>
-                <p>{project.tags[0]}</p>
+                <p>{project.role[0]}</p>
               </div>
             </Link>
           </article>
