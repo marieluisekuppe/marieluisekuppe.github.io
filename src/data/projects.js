@@ -1,5 +1,64 @@
 const projects = [
   {
+    slug: "uv_indeks",
+    title: "UV-INDEKS",
+    year: "2026",
+    summary:
+      "Skoleprojekt, hvor vi skal redesigne et eksisterende digitalt produkt ved at gøre det mindeværdigt.",
+    description:
+      "Dynamic User Interface: Kræftens Bekæmpelse har udviklet en app, som skal gøre det nemt for en at holde øje med uv-indekset og undgå solskoldninger. Desværre er appen dog relativt kedelig - og mangler noget mindeværdigt. Vi har igennem brugerundersøgelser og en hypotese udarbejdedt en ny forside til uv-indeks appen.",
+    tags: ["Redesign & optimering", "Next.js"],
+    collaboration: ["3 personer"],
+    role: ["Brugerundersøgelse", "Hypotese", "Redesign", "Optimering"],
+    duration: ["3 uger"],
+    image: `${import.meta.env.BASE_URL}uv-indeks/uv-indeks.png`,
+    links: [
+      {
+        label: "Live Site",
+        href: "https://dynamic-user-interface-uv.vercel.app/",
+      },
+      {
+        label: "GitHub repo",
+        href: "https://github.com/Line-jpg/dynamic-user-interface-uv",
+      },
+    ],
+    caseSections: [
+      {
+        heading: "Undersøgelse og prioritet",
+        paragraphs: [
+          "Igennem heuristisk evalueringer, brugerundersøgelser og iteration, er vi kommet frem til disse følgende tre områder til forbedring.",
+        ],
+        subheading: "3 centrale områder til forbedring",
+        issueCards: [
+          {
+            number: "01",
+            title: "Fra graf til urskive",
+            description:
+              "Vi erstattede den traditionelle graf med en interaktiv urskive, der giver brugeren mulighed for at udforske UV-indekset på forskellige tidspunkter af dagen. Samtidig tilpasser baggrunden sig UV-indeksets farveskala.",
+          },
+          {
+            number: "02",
+            title: "Beskyttelse",
+            description:
+              "Vi tilføjede en informationsboks med konkrete anbefalinger til solbeskyttelse baseret på UV-indekset. Formålet er at øge brugerens bevidsthed om solens påvirkning og gøre det lettere at tage de rette forholdsregler.",
+          },
+          {
+            number: "03",
+            title: "Dagsoversigt",
+            description:
+              "Vi tilføjede en dagsoversigt, der giver brugeren et 'at a glance'-overblik over dagens maksimale UV-indeks, og hvornår UV-strålingen forventes at være højest.",
+          },
+          {
+            number: "04",
+            title: "Solmaskot",
+            description:
+              "Vi tilføjede en solmaskot i navigationsbaren, der visuelt formidler det aktuelle UV-indeks. Maskotten er permanent synlig, så brugeren altid kan følge UV-niveauet, uanset hvor i appen de befinder sig.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "webapp_2gather",
     title: "2GATHER",
     year: "2026",

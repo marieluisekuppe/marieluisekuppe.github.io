@@ -86,6 +86,10 @@ function ProjectPage() {
           <div className="project-hero-copy">
             <p className="project-label">{project.year} · Portfolio</p>
             <h1>{project.title}</h1>
+            {project.summary && (
+              <p className="project-summary">{project.summary}</p>
+            )}
+            <br />
             {Array.isArray(project.description) ? (
               project.description.map((paragraph) => (
                 <p className="project-intro" key={paragraph}>
